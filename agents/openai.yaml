@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuous Doc Dev"
+  short_description: "Actively and continuously develop from project documents."
+  default_prompt: "Use this skill to audit the project docs, select the next ready task, implement it, verify it, update docs, and continue until a stop condition is reached."
